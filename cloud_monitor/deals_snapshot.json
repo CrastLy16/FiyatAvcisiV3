@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796122659060,
+  "updatedAt": 1796130151388,
   "products": [
     {
       "id": "p_5b262716",
@@ -100,8 +100,8 @@
       "site": "MEDIAMARKT",
       "url": "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar",
       "minDropPercent": 20,
-      "scannedCount": 5,
-      "status": "5 ürün tarandı (HTTP)",
+      "scannedCount": 7,
+      "status": "7 ürün tarandı (HTTP)",
       "knownPrices": {
         "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar": 40.0,
         "https://www.mediamarkt.com.tr/tr/campaign/avantajli-urunler": 2000.0,
@@ -111,7 +111,8 @@
         "https://www.mediamarkt.com.tr/tr/category/9000-btu-klima-873050.html": 900.0,
         "https://www.mediamarkt.com.tr/tr/category/12000-btu-klima-873049.html": 120.0,
         "https://www.mediamarkt.com.tr/tr/category/18000-btu-klima-898013.html": 180.0,
-        "https://www.mediamarkt.com.tr/tr/category/24000-btu-klima-898015.html": 240.0
+        "https://www.mediamarkt.com.tr/tr/category/24000-btu-klima-898015.html": 240.0,
+        "https://www.mediamarkt.com.tr/tr/promo-list/PFF_01A_NB_M365_011226": 40.0
       }
     }
   ],
