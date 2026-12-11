@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797008258173,
+  "updatedAt": 1797013006642,
   "products": [
     {
       "id": "p_5b262716",
@@ -30,8 +30,8 @@
       "site": "AMAZON",
       "url": "https://www.amazon.com.tr/gp/goldbox",
       "minDropPercent": 20,
-      "scannedCount": 32,
-      "status": "32 ürün tarandı (HTTP)",
+      "scannedCount": 33,
+      "status": "33 ürün tarandı (HTTP)",
       "knownPrices": {
         "https://www.amazon.com.tr/blackfriday/ref=TRBF26?_encoding=UTF8&bubble-id=TOP100-bubble&pd_rd_w=ENi6x&content-id=amzn1.sym.f46b7f4f-3015-4a20-867c-6182a0f7378a&pf_rd_p=f46b7f4f-3015-4a20-867c-6182a0f7378a&pf_rd_r=GA06SZ0YFWC5KK1KG634&pd_rd_wg=SaE6g&pd_rd_r=ec343e57-6fc5-4350-8844-87e0cb9a3fbf#dealsGridLinkAnchor": 100.0,
         "https://www.amazon.com.tr/gp/goldbox": 40.0,
@@ -195,7 +195,39 @@
         "https://www.amazon.com.tr/Eti-Browni-Intense-Mini-%C3%87ikolatal%C4%B1/dp/B0C2D3MLJG?pd_rd_w=hNxJo&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=3NVC3MQ87QQ8FFQZZSDF&pd_rd_wg=myazR&pd_rd_r=4ad1bacd-aa14-4c4f-a1f5-5ae71d812891&pd_rd_i=B0C2D3MLJG&ref_=dossier_default_ref_B0C2D3MLJG": 28.0,
         "https://www.amazon.com.tr/Eti-Finger-Bisk%C3%BCvi-150/dp/B01N7YPUAL?pd_rd_w=hNxJo&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=3NVC3MQ87QQ8FFQZZSDF&pd_rd_wg=myazR&pd_rd_r=4ad1bacd-aa14-4c4f-a1f5-5ae71d812891&pd_rd_i=B01N7YPUAL&ref_=dossier_default_ref_B01N7YPUAL": 81.0,
         "https://www.amazon.com.tr/PUMA-Unisex-Yeti%C5%9Fkin-Ayakkab%C4%B1-Black-PUMA/dp/B0DLG5FPZS?pd_rd_w=hNxJo&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=3NVC3MQ87QQ8FFQZZSDF&pd_rd_wg=myazR&pd_rd_r=4ad1bacd-aa14-4c4f-a1f5-5ae71d812891&pd_rd_i=B0DLG5FPZS&ref_=dossier_default_ref_B0DLG5FPZS": 30.0,
-        "https://www.amazon.com.tr/TP-Link-Tapo-C211-G%C3%BCvenli%C4%9Fi-Kameras%C4%B1/dp/B0CHFG8XBZ?pd_rd_w=FeNAP&content-id=amzn1.sym.651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_p=651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_r=3NVC3MQ87QQ8FFQZZSDF&pd_rd_wg=myazR&pd_rd_r=4ad1bacd-aa14-4c4f-a1f5-5ae71d812891&pd_rd_i=B0CHFG8XBZ&ref_=dossier_default_ref_B0CHFG8XBZ": 211.0
+        "https://www.amazon.com.tr/TP-Link-Tapo-C211-G%C3%BCvenli%C4%9Fi-Kameras%C4%B1/dp/B0CHFG8XBZ?pd_rd_w=FeNAP&content-id=amzn1.sym.651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_p=651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_r=3NVC3MQ87QQ8FFQZZSDF&pd_rd_wg=myazR&pd_rd_r=4ad1bacd-aa14-4c4f-a1f5-5ae71d812891&pd_rd_i=B0CHFG8XBZ&ref_=dossier_default_ref_B0CHFG8XBZ": 211.0,
+        "https://www.amazon.com.tr/yilinsonfirsatlari?ref_=nav_cs_gb&bubble-id=trending-bubble&pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e#dealsGridLinkAnchor": 25.0,
+        "https://www.amazon.com.tr/Samsung-S26Plus-Depolama-Telefonu-%C3%96zelle%C5%9Ftirilmi%C5%9F/dp/B0GP1TCB7L?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0GP1TCB7L&ref_=dossier_default_ref_B0GP1TCB7L": 26.0,
+        "https://www.amazon.com.tr/TP-Link-Tapo-C211-G%C3%BCvenli%C4%9Fi-Kameras%C4%B1/dp/B0CHFG8XBZ?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0CHFG8XBZ&ref_=dossier_default_ref_B0CHFG8XBZ": 211.0,
+        "https://www.amazon.com.tr/CAMPER-K300330-Camper-Ground-K300330-018/dp/B0H3LX7VCN?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0H3LX7VCN&ref_=dossier_default_ref_B0H3LX7VCN": 43.0,
+        "https://www.amazon.com.tr/Minesk-G150-Turbo-Hava-%C3%9Cfleyici/dp/B0G4HH2MGF?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0G4HH2MGF&ref_=dossier_default_ref_B0G4HH2MGF": 150.0,
+        "https://www.amazon.com.tr/Eti-Cin-Portakall%C4%B1-Bisk%C3%BCvi-Adet/dp/B08YJT48YP?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B08YJT48YP&ref_=dossier_default_ref_B08YJT48YP": 25.0,
+        "https://www.amazon.com.tr/Camper-Kad%C4%B1n-Serra-Ayakkab%C4%B1-Beyaz/dp/B0FN4PTW89?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0FN4PTW89&ref_=dossier_default_ref_B0FN4PTW89": 35.0,
+        "https://www.amazon.com.tr/Eti-Browni-Intense-Gold-%C3%87ikolatal%C4%B1/dp/B0C2D3XZNB?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0C2D3XZNB&ref_=dossier_default_ref_B0C2D3XZNB": 25.0,
+        "https://www.amazon.com.tr/Casio-FX-991ES-Bilimsel-Hesap-Makinesi/dp/B0846D5CBP?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0846D5CBP&ref_=dossier_default_ref_B0846D5CBP": 991.0,
+        "https://www.amazon.com.tr/CAMPER-K400818-Camper-Brutus-K400818-005/dp/B0GFGN3JK9?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0GFGN3JK9&ref_=dossier_default_ref_B0GFGN3JK9": 40.0,
+        "https://www.amazon.com.tr/Tommy-Hilfiger-ESSENTIAL-PADDED-JACKET/dp/B0DK29D3X3?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0DK29D3X3&ref_=dossier_default_ref_B0DK29D3X3": 60.0,
+        "https://www.amazon.com.tr/Moliendo-House-Blend-Filtre-%C3%87ekirdek/dp/B08XZRX5WW?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B08XZRX5WW&ref_=dossier_default_ref_B08XZRX5WW": 100.0,
+        "https://www.amazon.com.tr/TP-Link-Tapo-L530E-2-pack-Renkli/dp/B08QRQQ53T?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B08QRQQ53T&ref_=dossier_default_ref_B08QRQQ53T": 27.0,
+        "https://www.amazon.com.tr/Urban-Care-Hibiscus-Butter-Durulanmayan/dp/B088DDN1YP?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B088DDN1YP&ref_=dossier_default_ref_B088DDN1YP": 25.0,
+        "https://www.amazon.com.tr/Columbia-Erkek-Steens-Mountain-Fermuarl%C4%B1/dp/B0D5VYSMHP?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0D5VYSMHP&ref_=dossier_default_ref_B0D5VYSMHP": 40.0,
+        "https://www.amazon.com.tr/adidas-Erkek-TERREX-TRACEFINDER-Ayakkab%C4%B1/dp/B0CYV673NY?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0CYV673NY&ref_=dossier_default_ref_B0CYV673NY": 30.0,
+        "https://www.amazon.com.tr/CHARMERA-Anahtarl%C4%B1k-Dijital-Kamera-Kutusu/dp/B0H29JN7MF?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0H29JN7MF&ref_=dossier_default_ref_B0H29JN7MF": 2995.0,
+        "https://www.amazon.com.tr/ThermoPro-TP50-termo-higrometre-termometresi-higrometre/dp/B01H1R0K68?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B01H1R0K68&ref_=dossier_default_ref_B01H1R0K68": 50.0,
+        "https://www.amazon.com.tr/Calvin-Klein-Erkek-G%C3%B6vde-Siyah/dp/B0CC9N81TW?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0CC9N81TW&ref_=dossier_default_ref_B0CC9N81TW": 63.0,
+        "https://www.amazon.com.tr/Tommy-Hilfiger-jersey-boat-nk-sweater/dp/B0CQX9HRTW?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0CQX9HRTW&ref_=dossier_default_ref_B0CQX9HRTW": 95.0,
+        "https://www.amazon.com.tr/Xiaomi-Ta%C5%9F%C4%B1nabilir-Bluetooth-Ba%C4%9Flant%C4%B1s%C4%B1n%C4%B1-Destekler/dp/B0D5LS1CMV?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0D5LS1CMV&ref_=dossier_default_ref_B0D5LS1CMV": 67.0,
+        "https://www.amazon.com.tr/NB-North-Bayou-Braketi-Kapasitesi/dp/B08C9JVFJF?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B08C9JVFJF&ref_=dossier_default_ref_B08C9JVFJF": 45.0,
+        "https://www.amazon.com.tr/Moliendo-Breakfast-Blend-Filtre-%C3%96%C4%9F%C3%BCt%C3%BClm%C3%BC%C5%9F/dp/B0B7XMHQ96?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0B7XMHQ96&ref_=dossier_default_ref_B0B7XMHQ96": 250.0,
+        "https://www.amazon.com.tr/Tommy-Hilfiger-Greenwich-Ayakkab%C4%B1-Holiday/dp/B0G26FGYTT?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0G26FGYTT&ref_=dossier_default_ref_B0G26FGYTT": 90.0,
+        "https://www.amazon.com.tr/adidas-Unisex-%C3%87ocuk-Galaxy-Ayakkab%C4%B1s%C4%B1/dp/B0FTSG3475?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0FTSG3475&ref_=dossier_default_ref_B0FTSG3475": 34.0,
+        "https://www.amazon.com.tr/Eti-Lifalif-Yulaf-Ezmesi-950/dp/B0C3RMKZ53?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0C3RMKZ53&ref_=dossier_default_ref_B0C3RMKZ53": 87.0,
+        "https://www.amazon.com.tr/Eti-Browni-Vi%C5%9Fne-Soslu-%C3%87ikolatal%C4%B1/dp/B0BVGC2BKW?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0BVGC2BKW&ref_=dossier_default_ref_B0BVGC2BKW": 45.0,
+        "https://www.amazon.com.tr/Spigen-Is%C4%B1s%C4%B1n%C4%B1-Destekli-Korumal%C4%B1-Adapt%C3%B6r%C3%BC/dp/B0DWT5G6QQ?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0DWT5G6QQ&ref_=dossier_default_ref_B0DWT5G6QQ": 87.0,
+        "https://www.amazon.com.tr/adidas-STREETTALK-Erkek-Ayakkab%C4%B1-Futbol/dp/B0DL7J4NQM?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0DL7J4NQM&ref_=dossier_default_ref_B0DL7J4NQM": 827.0,
+        "https://www.amazon.com.tr/Xiaomi-Pocket-Ta%C5%9F%C4%B1nabilir-Bluetooth-Hoparl%C3%B6r/dp/B0FN7XC2J7?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0FN7XC2J7&ref_=dossier_default_ref_B0FN7XC2J7": 28.0,
+        "https://www.amazon.com.tr/Calitte-Typer-TP-Koltu%C4%9Fu-Terletmeyen/dp/B0GQQK5M82?pd_rd_w=JqeaH&content-id=amzn1.sym.651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_p=651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0GQQK5M82&ref_=dossier_default_ref_B0GQQK5M82": 90.0,
+        "https://www.amazon.com.tr/Omak-Ki%C5%9Filik-Elektrikli-Battaniye-90x145/dp/B07N2Z2VVQ?pd_rd_w=JqeaH&content-id=amzn1.sym.651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_p=651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B07N2Z2VVQ&ref_=dossier_default_ref_B07N2Z2VVQ": 779.0
       }
     },
     {
@@ -244,8 +276,8 @@
       "site": "TEKNOSA",
       "url": "https://www.teknosa.com/kampanyalar/",
       "minDropPercent": 20,
-      "scannedCount": 3,
-      "status": "3 ürün tarandı (Chromium)",
+      "scannedCount": 0,
+      "status": "0 ürün tarandı (Chromium)",
       "knownPrices": {
         "https://www.teknosa.com/samsung-galaxy-s26-5g-c-5935": 26.0,
         "https://www.teknosa.com/samsung-galaxy-s25-c-5432": 25.0,
@@ -276,9 +308,19 @@
   ],
   "bigDeals": [
     {
+      "title": "Eti Browni Gold Vişne Soslu Çikolatalı Kek 45 g x 24 Adet -% 10 Fırsat 342,72 TL 342 72 TL Önceki: 381,60 TL 381,60 TL",
+      "site": "AMAZON",
+      "url": "https://www.amazon.com.tr/Eti-Browni-Vi%C5%9Fne-Soslu-%C3%87ikolatal%C4%B1/dp/B0BVGC2BKW?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0BVGC2BKW&ref_=dossier_default_ref_B0BVGC2BKW",
+      "oldPrice": 381.6,
+      "newPrice": 45.0,
+      "dropPercent": 88.2,
+      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
+      "isFromCategory": true
+    },
+    {
       "title": "URBAN Care Twisted Curls Hibiscus & Shea Butter Kıvırcık ve Dalgalı Saçlara Özel Durulanmayan Bakım Kremi 175 ml- Vegan -% 25 Fırsat 134,00 ",
       "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/Urban-Care-Hibiscus-Butter-Durulanmayan/dp/B088DDN1YP?pd_rd_w=hNxJo&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=3NVC3MQ87QQ8FFQZZSDF&pd_rd_wg=myazR&pd_rd_r=4ad1bacd-aa14-4c4f-a1f5-5ae71d812891&pd_rd_i=B088DDN1YP&ref_=dossier_default_ref_B088DDN1YP",
+      "url": "https://www.amazon.com.tr/Urban-Care-Hibiscus-Butter-Durulanmayan/dp/B088DDN1YP?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B088DDN1YP&ref_=dossier_default_ref_B088DDN1YP",
       "oldPrice": 179.0,
       "newPrice": 25.0,
       "dropPercent": 86.0,
@@ -286,22 +328,32 @@
       "isFromCategory": true
     },
     {
-      "title": "Eti Lifalif Kuru Meyveli ve Fındıklı Müsli 350 g -% 40 90 günün en düşük fiyatı 83,97 TL 83 97 TL Önceki: 139,95 TL 139,95 TL",
+      "title": "Streettalk Erkek Beyaz Sneaker Ayakkabı JP8279 | adidas Streettalk – kült parmak ucu ve sportif sokak tarzına sahip cesur ifadeli spor ayakk",
       "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/Eti-Lifalif-Meyveli-F%C4%B1nd%C4%B1kl%C4%B1-M%C3%BCsli/dp/B00H5NKZ46?pd_rd_w=hNxJo&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=3NVC3MQ87QQ8FFQZZSDF&pd_rd_wg=myazR&pd_rd_r=4ad1bacd-aa14-4c4f-a1f5-5ae71d812891&pd_rd_i=B00H5NKZ46&ref_=dossier_default_ref_B00H5NKZ46",
-      "oldPrice": 139.95,
-      "newPrice": 40.0,
-      "dropPercent": 71.4,
+      "url": "https://www.amazon.com.tr/adidas-STREETTALK-Erkek-Ayakkab%C4%B1-Futbol/dp/B0DL7J4NQM?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0DL7J4NQM&ref_=dossier_default_ref_B0DL7J4NQM",
+      "oldPrice": 2004.91,
+      "newPrice": 827.0,
+      "dropPercent": 58.8,
       "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
       "isFromCategory": true
     },
     {
-      "title": "Eti Finger Bisküvi 6 x 150 g -% 21 Fırsat 138,81 TL 138 81 TL Önceki: 174,90 TL 174,90 TL",
+      "title": "Moliendo Finest Coffee Breakfast Blend Filtre Kahve (Öğütülmüş Filtre Kahve) 250 g -% 8 Fırsat 375,00 TL 375 00 TL Önceki: 406,58 TL 406,58 ",
       "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/Eti-Finger-Bisk%C3%BCvi-150/dp/B01N7YPUAL?pd_rd_w=hNxJo&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=3NVC3MQ87QQ8FFQZZSDF&pd_rd_wg=myazR&pd_rd_r=4ad1bacd-aa14-4c4f-a1f5-5ae71d812891&pd_rd_i=B01N7YPUAL&ref_=dossier_default_ref_B01N7YPUAL",
-      "oldPrice": 174.9,
-      "newPrice": 81.0,
-      "dropPercent": 53.7,
+      "url": "https://www.amazon.com.tr/Moliendo-Breakfast-Blend-Filtre-%C3%96%C4%9F%C3%BCt%C3%BClm%C3%BC%C5%9F/dp/B0B7XMHQ96?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0B7XMHQ96&ref_=dossier_default_ref_B0B7XMHQ96",
+      "oldPrice": 406.58,
+      "newPrice": 250.0,
+      "dropPercent": 38.5,
+      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
+      "isFromCategory": true
+    },
+    {
+      "title": "Casio FX-991ES Plus Bilimsel Hesap Makinesi -% 5 Fırsat 1.330,00 TL 1.330 00 TL Önceki: 1.400,00 TL 1.400,00 TL",
+      "site": "AMAZON",
+      "url": "https://www.amazon.com.tr/Casio-FX-991ES-Bilimsel-Hesap-Makinesi/dp/B0846D5CBP?pd_rd_w=qNzLX&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=D4XYCBBF8BG80JQT3M6N&pd_rd_wg=NQD2z&pd_rd_r=66fb0f06-ffee-461a-825e-f521d2e14f5e&pd_rd_i=B0846D5CBP&ref_=dossier_default_ref_B0846D5CBP",
+      "oldPrice": 1400.0,
+      "newPrice": 991.0,
+      "dropPercent": 29.2,
       "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
       "isFromCategory": true
     }
