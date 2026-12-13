@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797131512984,
+  "updatedAt": 1797139954205,
   "products": [
     {
       "id": "p_5b262716",
@@ -30,8 +30,8 @@
       "site": "AMAZON",
       "url": "https://www.amazon.com.tr/gp/goldbox",
       "minDropPercent": 20,
-      "scannedCount": 34,
-      "status": "34 ürün tarandı (HTTP)",
+      "scannedCount": 32,
+      "status": "32 ürün tarandı (HTTP)",
       "knownPrices": {
         "https://www.amazon.com.tr/blackfriday/ref=TRBF26?_encoding=UTF8&bubble-id=TOP100-bubble&pd_rd_w=ENi6x&content-id=amzn1.sym.f46b7f4f-3015-4a20-867c-6182a0f7378a&pf_rd_p=f46b7f4f-3015-4a20-867c-6182a0f7378a&pf_rd_r=GA06SZ0YFWC5KK1KG634&pd_rd_wg=SaE6g&pd_rd_r=ec343e57-6fc5-4350-8844-87e0cb9a3fbf#dealsGridLinkAnchor": 100.0,
         "https://www.amazon.com.tr/gp/goldbox": 40.0,
@@ -1018,7 +1018,38 @@
         "https://www.amazon.com.tr/CAMPER-K101129-Camper-Erkek-K101129-002/dp/B0GFG8KM89?pd_rd_w=neZnZ&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=PW8Y0SVZGE5966SD8WV0&pd_rd_wg=6UuHj&pd_rd_r=14a25c9f-1cdd-45f8-98fb-4f143349cc9e&pd_rd_i=B0GFG8KM89&ref_=dossier_default_ref_B0GFG8KM89": 52.0,
         "https://www.amazon.com.tr/Ceyo-Bahama-10-Erkek-Ortopedik-Terlik/dp/B0H8ZLJLJZ?pd_rd_w=neZnZ&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=PW8Y0SVZGE5966SD8WV0&pd_rd_wg=6UuHj&pd_rd_r=14a25c9f-1cdd-45f8-98fb-4f143349cc9e&pd_rd_i=B0H8ZLJLJZ&ref_=dossier_default_ref_B0H8ZLJLJZ": 2080.0,
         "https://www.amazon.com.tr/TP-Link-Tapo-C211-G%C3%BCvenli%C4%9Fi-Kameras%C4%B1/dp/B0CHFG8XBZ?pd_rd_w=kmtaK&content-id=amzn1.sym.651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_p=651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_r=PW8Y0SVZGE5966SD8WV0&pd_rd_wg=6UuHj&pd_rd_r=14a25c9f-1cdd-45f8-98fb-4f143349cc9e&pd_rd_i=B0CHFG8XBZ&ref_=dossier_default_ref_B0CHFG8XBZ": 211.0,
-        "https://www.amazon.com.tr/DW200-Kablosuz-Temizlik-Temizleme-Bildirimi/dp/B0GZL3VS3R?pd_rd_w=kmtaK&content-id=amzn1.sym.651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_p=651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_r=PW8Y0SVZGE5966SD8WV0&pd_rd_wg=6UuHj&pd_rd_r=14a25c9f-1cdd-45f8-98fb-4f143349cc9e&pd_rd_i=B0GZL3VS3R&ref_=dossier_default_ref_B0GZL3VS3R": 200.0
+        "https://www.amazon.com.tr/DW200-Kablosuz-Temizlik-Temizleme-Bildirimi/dp/B0GZL3VS3R?pd_rd_w=kmtaK&content-id=amzn1.sym.651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_p=651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_r=PW8Y0SVZGE5966SD8WV0&pd_rd_wg=6UuHj&pd_rd_r=14a25c9f-1cdd-45f8-98fb-4f143349cc9e&pd_rd_i=B0GZL3VS3R&ref_=dossier_default_ref_B0GZL3VS3R": 200.0,
+        "https://www.amazon.com.tr/yilinsonfirsatlari?ref_=nav_cs_gb&bubble-id=trending-bubble&pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01#dealsGridLinkAnchor": 25.0,
+        "https://www.amazon.com.tr/adidas-Handball-Spezial-Kahverengi-Ayakkab%C4%B1/dp/B0HS8RFYMC?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0HS8RFYMC&ref_=dossier_default_ref_B0HS8RFYMC": 365.0,
+        "https://www.amazon.com.tr/Minesk-G150-Turbo-Hava-%C3%9Cfleyici/dp/B0G4HH2MGF?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0G4HH2MGF&ref_=dossier_default_ref_B0G4HH2MGF": 150.0,
+        "https://www.amazon.com.tr/TP-Link-Tapo-C211-G%C3%BCvenli%C4%9Fi-Kameras%C4%B1/dp/B0CHFG8XBZ?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0CHFG8XBZ&ref_=dossier_default_ref_B0CHFG8XBZ": 211.0,
+        "https://www.amazon.com.tr/TP-Link-Tapo-L530E-2-pack-Renkli/dp/B08QRQQ53T?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B08QRQQ53T&ref_=dossier_default_ref_B08QRQQ53T": 27.0,
+        "https://www.amazon.com.tr/Anker-Cihaz%C4%B1-Portlu-fazlas%C4%B1-Kablosu/dp/B0CF9M921H?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0CF9M921H&ref_=dossier_default_ref_B0CF9M921H": 234.0,
+        "https://www.amazon.com.tr/%C3%87ocuk-Menek%C5%9Fe-Elbise-50325639-VR037/dp/B0HFKWH6V1?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0HFKWH6V1&ref_=dossier_default_ref_B0HFKWH6V1": 33.0,
+        "https://www.amazon.com.tr/EC%C4%B0NN%C4%B0LER-Kolektif/dp/6053605662?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=6053605662&ref_=dossier_default_ref_6053605662": 297.0,
+        "https://www.amazon.com.tr/Sabri-Tuncer-Ayval%C4%B1k-Zeytin-%C3%87i%C3%A7e%C4%9Fi/dp/B0B38YHMDT?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0B38YHMDT&ref_=dossier_default_ref_B0B38YHMDT": 30.0,
+        "https://www.amazon.com.tr/PUMA-397454-04-TIFOSI-Ayakkab%C4%B1/dp/B0F42RNFVM?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0F42RNFVM&ref_=dossier_default_ref_B0F42RNFVM": 50.0,
+        "https://www.amazon.com.tr/Tchibo-Professional-Espresso-%C3%87ekirdek-Kahve/dp/B0BVZYQHKW?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0BVZYQHKW&ref_=dossier_default_ref_B0BVZYQHKW": 2222.0,
+        "https://www.amazon.com.tr/CAMPER-K300330-Camper-Ground-K300330-018/dp/B0H3M5QVYT?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0H3M5QVYT&ref_=dossier_default_ref_B0H3M5QVYT": 43.0,
+        "https://www.amazon.com.tr/CAMPER-K400739-Camper-Kad%C4%B1n-K400739-004/dp/B0H3M9C5N6?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0H3M9C5N6&ref_=dossier_default_ref_B0H3M9C5N6": 365.0,
+        "https://www.amazon.com.tr/PUMA-Unisex-Shorts-Rhythm-Intense-Orange/dp/B0FFSYWPB4?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0FFSYWPB4&ref_=dossier_default_ref_B0FFSYWPB4": 41.0,
+        "https://www.amazon.com.tr/CAMPER-K100864-Camper-Erkek-K100864-055/dp/B0GFGLZVHX?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0GFGLZVHX&ref_=dossier_default_ref_B0GFGLZVHX": 55.0,
+        "https://www.amazon.com.tr/adidas-Samba-Comfort-Closure-Elastic/dp/B0FMXWYZ2K?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0FMXWYZ2K&ref_=dossier_default_ref_B0FMXWYZ2K": 30.0,
+        "https://www.amazon.com.tr/adidas-Lightblaze-Erkek-Ko%C5%9Fu-Ayakkab%C4%B1s%C4%B1/dp/B0GX7CLNKX?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0GX7CLNKX&ref_=dossier_default_ref_B0GX7CLNKX": 365.0,
+        "https://www.amazon.com.tr/Camper-Serra-K201719-kad%C4%B1n-ayakkab%C4%B1s%C4%B1/dp/B0GFG8S4JD?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0GFG8S4JD&ref_=dossier_default_ref_B0GFG8S4JD": 30.0,
+        "https://www.amazon.com.tr/Camper-Milah-Kahverengi-CMPK400776-010-CMP-004/dp/B0GFGN4F4F?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0GFGN4F4F&ref_=dossier_default_ref_B0GFGN4F4F": 25.0,
+        "https://www.amazon.com.tr/SKECHERS-DLUX-WALKER-PRETTY-Sandalet/dp/B0F6Y8FB5Z?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0F6Y8FB5Z&ref_=dossier_default_ref_B0F6Y8FB5Z": 38.0,
+        "https://www.amazon.com.tr/CAMPER-K201799-Camper-Kad%C4%B1n-K201799-008/dp/B0GFGDXDV7?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0GFGDXDV7&ref_=dossier_default_ref_B0GFGDXDV7": 45.0,
+        "https://www.amazon.com.tr/Skechers-Erkek-Performans%C4%B1-Siyah-42-5/dp/B0DVZMGWKF?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0DVZMGWKF&ref_=dossier_default_ref_B0DVZMGWKF": 60.0,
+        "https://www.amazon.com.tr/Jack-Wolfskin-%C3%9Cniseks-%C5%9Fapka-rozet/dp/B0DLLGB71B?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0DLLGB71B&ref_=dossier_default_ref_B0DLLGB71B": 365.0,
+        "https://www.amazon.com.tr/CAMPER-K201824-Camper-Kad%C4%B1n-K201824-006/dp/B0GVT1BVY6?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0GVT1BVY6&ref_=dossier_default_ref_B0GVT1BVY6": 35.0,
+        "https://www.amazon.com.tr/Skechers-303108L-MERMAID-DREAMS-SANDAL/dp/B0DP1LVW9B?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0DP1LVW9B&ref_=dossier_default_ref_B0DP1LVW9B": 60.0,
+        "https://www.amazon.com.tr/TOMMY-HILFIGER-BACKPACK-%C3%87antas%C4%B1-Kahverengi/dp/B0FBX1JPDD?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0FBX1JPDD&ref_=dossier_default_ref_B0FBX1JPDD": 30.0,
+        "https://www.amazon.com.tr/CAMPER-K201885-Camper-Kad%C4%B1n-K201885-006/dp/B0GFGMSXHW?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0GFGMSXHW&ref_=dossier_default_ref_B0GFGMSXHW": 45.0,
+        "https://www.amazon.com.tr/PUMA-Scuderia-Ferrari-Erkek-Ceketi/dp/B0G53V84XF?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0G53V84XF&ref_=dossier_default_ref_B0G53V84XF": 25.0,
+        "https://www.amazon.com.tr/Caterpillar-Colorado-015G100095-Kahverengi-Unisex/dp/B01MFA8FT6?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B01MFA8FT6&ref_=dossier_default_ref_B01MFA8FT6": 44.0,
+        "https://www.amazon.com.tr/Skechers-150338-LTMV-ARCH-FIT/dp/B0G6F4DCC6?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0G6F4DCC6&ref_=dossier_default_ref_B0G6F4DCC6": 50.0,
+        "https://www.amazon.com.tr/Relux-RBS6000-Wellness-InnerTrace-Tart%C4%B1s%C4%B1/dp/B0D6BQSS79?pd_rd_w=PvKsd&content-id=amzn1.sym.651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_p=651d0df1-3540-43f4-9816-86c2a83afd94&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0D6BQSS79&ref_=dossier_default_ref_B0D6BQSS79": 90.0
       }
     },
     {
@@ -1099,22 +1130,32 @@
   ],
   "bigDeals": [
     {
-      "title": "Zore Shira Serisi Micro USB Kablo 3m Siyah -% 5 30 günün en düşük fiyatı 270,00 TL 270 00 TL Önceki: 285,00 TL 285,00 TL",
+      "title": "Jack Wolfskin A61610 Badge Beanie Bere Siyah Unisex Bere -% 5 365 günün en düşük fiyatı 1.899,05 TL 1.899 05 TL Önceki: 1.999,00 TL 1.999,00",
       "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/Shira-Serisi-Micro-Kablo-Metre/dp/B09WKGC141?pd_rd_w=neZnZ&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=PW8Y0SVZGE5966SD8WV0&pd_rd_wg=6UuHj&pd_rd_r=14a25c9f-1cdd-45f8-98fb-4f143349cc9e&pd_rd_i=B09WKGC141&ref_=dossier_default_ref_B09WKGC141",
-      "oldPrice": 285.0,
-      "newPrice": 30.0,
-      "dropPercent": 89.5,
+      "url": "https://www.amazon.com.tr/Jack-Wolfskin-%C3%9Cniseks-%C5%9Fapka-rozet/dp/B0DLLGB71B?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0DLLGB71B&ref_=dossier_default_ref_B0DLLGB71B",
+      "oldPrice": 1999.0,
+      "newPrice": 365.0,
+      "dropPercent": 81.7,
       "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
       "isFromCategory": true
     },
     {
-      "title": "Sirma Doğal Maden Suyu 24x200 ml -% 4 365 günün en düşük fiyatı 159,90 TL 159 90 TL Önceki: 166,50 TL 166,50 TL",
+      "title": "Eyüp Sabri Tuncer Doğal ZeytinYağlı Ayvalık Zeytin Çiçeği El Ve Vücut Kremi 50 Ml Tüp (30 Çap) -% 4 365 günün en düşük fiyatı 118,80 TL 118 ",
       "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/S%C4%B1rma-Sade-Maden-200ml-Paket/dp/B09CLWYM52?pd_rd_w=neZnZ&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=PW8Y0SVZGE5966SD8WV0&pd_rd_wg=6UuHj&pd_rd_r=14a25c9f-1cdd-45f8-98fb-4f143349cc9e&pd_rd_i=B09CLWYM52&ref_=dossier_default_ref_B09CLWYM52",
-      "oldPrice": 166.5,
-      "newPrice": 90.0,
-      "dropPercent": 45.9,
+      "url": "https://www.amazon.com.tr/Sabri-Tuncer-Ayval%C4%B1k-Zeytin-%C3%87i%C3%A7e%C4%9Fi/dp/B0B38YHMDT?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0B38YHMDT&ref_=dossier_default_ref_B0B38YHMDT",
+      "oldPrice": 123.99,
+      "newPrice": 30.0,
+      "dropPercent": 75.8,
+      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
+      "isFromCategory": true
+    },
+    {
+      "title": "Anker 20W USB-C Hızlı Şarj Adaptörü, 18W USB-A, Çift Port, Eş Zamanlı Şarj, Kompakt Tasarım, MultiProtect Güvenlik, Siyah - B2348 -% 6 365 g",
+      "site": "AMAZON",
+      "url": "https://www.amazon.com.tr/Anker-Cihaz%C4%B1-Portlu-fazlas%C4%B1-Kablosu/dp/B0CF9M921H?pd_rd_w=trwz1&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=QEVKJD4GMJDMNA8X9GPG&pd_rd_wg=NDqIP&pd_rd_r=d1a4c2cc-ed62-4717-9c9d-87f5f15f6e01&pd_rd_i=B0CF9M921H&ref_=dossier_default_ref_B0CF9M921H",
+      "oldPrice": 799.0,
+      "newPrice": 234.0,
+      "dropPercent": 70.7,
       "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
       "isFromCategory": true
     }
