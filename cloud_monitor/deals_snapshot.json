@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797223013423,
+  "updatedAt": 1797231249376,
   "products": [
     {
       "id": "p_5b262716",
@@ -30,8 +30,8 @@
       "site": "AMAZON",
       "url": "https://www.amazon.com.tr/gp/goldbox",
       "minDropPercent": 20,
-      "scannedCount": 31,
-      "status": "31 ürün tarandı (HTTP)",
+      "scannedCount": 0,
+      "status": "0 ürün tarandı (HTTP)",
       "knownPrices": {
         "https://www.amazon.com.tr/blackfriday/ref=TRBF26?_encoding=UTF8&bubble-id=TOP100-bubble&pd_rd_w=ENi6x&content-id=amzn1.sym.f46b7f4f-3015-4a20-867c-6182a0f7378a&pf_rd_p=f46b7f4f-3015-4a20-867c-6182a0f7378a&pf_rd_r=GA06SZ0YFWC5KK1KG634&pd_rd_wg=SaE6g&pd_rd_r=ec343e57-6fc5-4350-8844-87e0cb9a3fbf#dealsGridLinkAnchor": 100.0,
         "https://www.amazon.com.tr/gp/goldbox": 40.0,
@@ -1653,96 +1653,5 @@
       }
     }
   ],
-  "bigDeals": [
-    {
-      "title": "Anthony Jackson 6 Çift Kutulu BAMBU Premium Klasik Erkek Çorap -% 18 60 günün en düşük fiyatı 491,92 TL 491 92 TL Önceki: 599,90 TL 599,90 T",
-      "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/Anthony-Jackson-Kutulu-Premium-LAC%C4%B0VERT/dp/B0F4NGPZTJ?pd_rd_w=E8RYE&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=12ZWNDXW10R0HA0QXEWS&pd_rd_wg=2eIV4&pd_rd_r=90e921fe-0532-45bf-af13-e5cdaa961c50&pd_rd_i=B0F4NGPZTJ&ref_=dossier_default_ref_B0F4NGPZTJ",
-      "oldPrice": 599.9,
-      "newPrice": 60.0,
-      "dropPercent": 90.0,
-      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
-      "isFromCategory": true
-    },
-    {
-      "title": "Nutraxin Vitals Magnesium 250 mg 60 Tablet Takviye Edici Gıda 30 günün en düşük fiyatı 293,37 TL 293 37 TL Önceki: 300,00 TL 300,00 TL",
-      "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/Nutraxin-Magnesium-Citrate-250mg-Tablet/dp/B08LSK1CCG?pd_rd_w=E8RYE&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=12ZWNDXW10R0HA0QXEWS&pd_rd_wg=2eIV4&pd_rd_r=90e921fe-0532-45bf-af13-e5cdaa961c50&pd_rd_i=B08LSK1CCG&ref_=dossier_default_ref_B08LSK1CCG",
-      "oldPrice": 300.0,
-      "newPrice": 30.0,
-      "dropPercent": 90.0,
-      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
-      "isFromCategory": true
-    },
-    {
-      "title": "Kahve Dünyası Lavi Sütlü ve Bitter Dolgulu Çikolata, 1kg Fırsat 651,90 TL 651 90 TL Önceki: 665,90 TL 665,90 TL",
-      "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/D%C3%BCnyas%C4%B1-Kar%C4%B1%C5%9F%C4%B1k-Dolgulu-%C3%87ikolata-Kutulu/dp/B0CN733719?pd_rd_w=E8RYE&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=12ZWNDXW10R0HA0QXEWS&pd_rd_wg=2eIV4&pd_rd_r=90e921fe-0532-45bf-af13-e5cdaa961c50&pd_rd_i=B0CN733719&ref_=dossier_default_ref_B0CN733719",
-      "oldPrice": 665.9,
-      "newPrice": 90.0,
-      "dropPercent": 86.5,
-      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
-      "isFromCategory": true
-    },
-    {
-      "title": "Würth Silikon Sprey 500 ml -% 5 90 günün en düşük fiyatı 418,00 TL 418 00 TL Önceki: 439,00 TL 439,00 TL",
-      "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/W%C3%BCrth-Silikon-Sprey-500ml/dp/B07CSMJT7B?pd_rd_w=E8RYE&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=12ZWNDXW10R0HA0QXEWS&pd_rd_wg=2eIV4&pd_rd_r=90e921fe-0532-45bf-af13-e5cdaa961c50&pd_rd_i=B07CSMJT7B&ref_=dossier_default_ref_B07CSMJT7B",
-      "oldPrice": 439.0,
-      "newPrice": 90.0,
-      "dropPercent": 79.5,
-      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
-      "isFromCategory": true
-    },
-    {
-      "title": "Dagi 5101Kc Düşük Bel İzsiz Slip 3'lü -% 10 Fırsat 404,96 TL 404 96 TL Önceki: 449,95 TL 449,95 TL",
-      "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/Dagi-Kad%C4%B1n-5101Kc-D%C3%BC%C5%9F%C3%BCk-%C4%B0zsiz/dp/B085P6CMYN?pd_rd_w=E8RYE&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=12ZWNDXW10R0HA0QXEWS&pd_rd_wg=2eIV4&pd_rd_r=90e921fe-0532-45bf-af13-e5cdaa961c50&pd_rd_i=B085P6CMYN&ref_=dossier_default_ref_B085P6CMYN",
-      "oldPrice": 449.95,
-      "newPrice": 96.0,
-      "dropPercent": 78.7,
-      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
-      "isFromCategory": true
-    },
-    {
-      "title": "Würth 38x60 cm Sentetik Mavi Temizlik Bezi -% 3 Fırsat 159,12 TL 159 12 TL Önceki: 163,50 TL 163,50 TL",
-      "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/W%C3%BCrth-Sentetik-G%C3%BCderi-Bez-38x60/dp/B07DKF4PXG?pd_rd_w=E8RYE&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=12ZWNDXW10R0HA0QXEWS&pd_rd_wg=2eIV4&pd_rd_r=90e921fe-0532-45bf-af13-e5cdaa961c50&pd_rd_i=B07DKF4PXG&ref_=dossier_default_ref_B07DKF4PXG",
-      "oldPrice": 163.5,
-      "newPrice": 38.0,
-      "dropPercent": 76.8,
-      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
-      "isFromCategory": true
-    },
-    {
-      "title": "PUMA Teamgoal günlük pantolon Örgü pantolon Erkek -% 14 365 günün en düşük fiyatı 1.160,23 TL 1.160 23 TL Önceki: 1.349,00 TL 1.349,00 TL",
-      "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/PUMA-Teamgoal-erkek-pantolon-pantolonu/dp/B0C4FCGKZ4?pd_rd_w=E8RYE&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=12ZWNDXW10R0HA0QXEWS&pd_rd_wg=2eIV4&pd_rd_r=90e921fe-0532-45bf-af13-e5cdaa961c50&pd_rd_i=B0C4FCGKZ4&ref_=dossier_default_ref_B0C4FCGKZ4",
-      "oldPrice": 1349.0,
-      "newPrice": 365.0,
-      "dropPercent": 72.9,
-      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
-      "isFromCategory": true
-    },
-    {
-      "title": "Sirma Doğal Maden Suyu 24x200 ml -% 4 365 günün en düşük fiyatı 159,90 TL 159 90 TL Önceki: 166,50 TL 166,50 TL",
-      "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/S%C4%B1rma-Sade-Maden-200ml-Paket/dp/B09CLWYM52?pd_rd_w=E8RYE&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=12ZWNDXW10R0HA0QXEWS&pd_rd_wg=2eIV4&pd_rd_r=90e921fe-0532-45bf-af13-e5cdaa961c50&pd_rd_i=B09CLWYM52&ref_=dossier_default_ref_B09CLWYM52",
-      "oldPrice": 166.5,
-      "newPrice": 90.0,
-      "dropPercent": 45.9,
-      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
-      "isFromCategory": true
-    },
-    {
-      "title": "Moliendo Finest Coffee House Blend Filtre Kahve (Öğütülmüş Filtre Kahve) 250 g -% 4 Fırsat 340,00 TL 340 00 TL Önceki: 354,75 TL 354,75 TL",
-      "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/Moliendo-House-Blend-Filtre-%C3%96%C4%9F%C3%BCt%C3%BClm%C3%BC%C5%9F/dp/B0B7XL1MFY?pd_rd_w=E8RYE&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=12ZWNDXW10R0HA0QXEWS&pd_rd_wg=2eIV4&pd_rd_r=90e921fe-0532-45bf-af13-e5cdaa961c50&pd_rd_i=B0B7XL1MFY&ref_=dossier_default_ref_B0B7XL1MFY",
-      "oldPrice": 354.75,
-      "newPrice": 250.0,
-      "dropPercent": 29.5,
-      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
-      "isFromCategory": true
-    }
-  ]
+  "bigDeals": []
 }
