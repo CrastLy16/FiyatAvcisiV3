@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797209919849,
+  "updatedAt": 1797216670700,
   "products": [
     {
       "id": "p_5b262716",
@@ -30,8 +30,8 @@
       "site": "AMAZON",
       "url": "https://www.amazon.com.tr/gp/goldbox",
       "minDropPercent": 20,
-      "scannedCount": 31,
-      "status": "31 ürün tarandı (HTTP)",
+      "scannedCount": 30,
+      "status": "30 ürün tarandı (HTTP)",
       "knownPrices": {
         "https://www.amazon.com.tr/blackfriday/ref=TRBF26?_encoding=UTF8&bubble-id=TOP100-bubble&pd_rd_w=ENi6x&content-id=amzn1.sym.f46b7f4f-3015-4a20-867c-6182a0f7378a&pf_rd_p=f46b7f4f-3015-4a20-867c-6182a0f7378a&pf_rd_r=GA06SZ0YFWC5KK1KG634&pd_rd_wg=SaE6g&pd_rd_r=ec343e57-6fc5-4350-8844-87e0cb9a3fbf#dealsGridLinkAnchor": 100.0,
         "https://www.amazon.com.tr/gp/goldbox": 40.0,
@@ -1513,7 +1513,37 @@
         "https://www.amazon.com.tr/Moliendo-House-Blend-Filtre-%C3%87ekirdek/dp/B08XZRX5WW?pd_rd_w=D6dPB&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=EFQSCX0H7DMR31A6935K&pd_rd_wg=PFOec&pd_rd_r=cc454c61-4353-4b2f-9b76-408bdc9457e3&pd_rd_i=B08XZRX5WW&ref_=dossier_default_ref_B08XZRX5WW": 100.0,
         "https://www.amazon.com.tr/Mini-Brands-Fridge-Koleksiyon-%C3%9Cr%C3%BCnleri/dp/B0DR3VG3YH?pd_rd_w=D6dPB&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=EFQSCX0H7DMR31A6935K&pd_rd_wg=PFOec&pd_rd_r=cc454c61-4353-4b2f-9b76-408bdc9457e3&pd_rd_i=B0DR3VG3YH&ref_=dossier_default_ref_B0DR3VG3YH": 55.0,
         "https://www.amazon.com.tr/Baseus-Bowie-Bluetooth-Kablosuz-Kulakl%C4%B1k/dp/B0DZ6Q2D43?pd_rd_w=D6dPB&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=EFQSCX0H7DMR31A6935K&pd_rd_wg=PFOec&pd_rd_r=cc454c61-4353-4b2f-9b76-408bdc9457e3&pd_rd_i=B0DZ6Q2D43&ref_=dossier_default_ref_B0DZ6Q2D43": 2499.0,
-        "https://www.amazon.com.tr/Lian-Li-W%C4%B0RELESS-REVERSE-G99-12RCL1W1W-00/dp/B0FD496JKJ?pd_rd_w=D6dPB&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=EFQSCX0H7DMR31A6935K&pd_rd_wg=PFOec&pd_rd_r=cc454c61-4353-4b2f-9b76-408bdc9457e3&pd_rd_i=B0FD496JKJ&ref_=dossier_default_ref_B0FD496JKJ": 99.0
+        "https://www.amazon.com.tr/Lian-Li-W%C4%B0RELESS-REVERSE-G99-12RCL1W1W-00/dp/B0FD496JKJ?pd_rd_w=D6dPB&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=EFQSCX0H7DMR31A6935K&pd_rd_wg=PFOec&pd_rd_r=cc454c61-4353-4b2f-9b76-408bdc9457e3&pd_rd_i=B0FD496JKJ&ref_=dossier_default_ref_B0FD496JKJ": 99.0,
+        "https://www.amazon.com.tr/yilinsonfirsatlari?ref_=nav_cs_gb&bubble-id=trending-bubble&pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1#dealsGridLinkAnchor": 26.0,
+        "https://www.amazon.com.tr/Elements-Ta%C5%9F%C4%B1nabilir-Harici-Hard-BU6Y0050BBK/dp/B07X41PWTY?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B07X41PWTY&ref_=dossier_default_ref_B07X41PWTY": 10199.0,
+        "https://www.amazon.com.tr/Apple-A16-%C3%A7ipli-iPad-Liquid/dp/B0DZ76HTDZ?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0DZ76HTDZ&ref_=dossier_default_ref_B0DZ76HTDZ": 128.0,
+        "https://www.amazon.com.tr/Hawk-Gaming-Chair-Oyuncu-Koltu%C4%9Fu/dp/B0GPQC5JYS?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0GPQC5JYS&ref_=dossier_default_ref_B0GPQC5JYS": 90.0,
+        "https://www.amazon.com.tr/ANTHONY-JACKSON-Premium-Likral%C4%B1-Erkek/dp/B0CCW6LYGN?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0CCW6LYGN&ref_=dossier_default_ref_B0CCW6LYGN": 60.0,
+        "https://www.amazon.com.tr/TRUTHEAR-Crinacle-Zero-S%C3%BCr%C3%BCc%C3%BCl%C3%BC-%C3%87%C4%B1kar%C4%B1labilir/dp/B0DZHC1H8F?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0DZHC1H8F&ref_=dossier_default_ref_B0DZHC1H8F": 90.0,
+        "https://www.amazon.com.tr/PUMA-Efekt-Premium-Kad%C4%B1n-Ayakkab%C4%B1/dp/B0DJD95YKP?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0DJD95YKP&ref_=dossier_default_ref_B0DJD95YKP": 365.0,
+        "https://www.amazon.com.tr/Anthony-Jackson-Kutulu-Premium-Bay-Bayan/dp/B0CLDSS2NM?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0CLDSS2NM&ref_=dossier_default_ref_B0CLDSS2NM": 92.0,
+        "https://www.amazon.com.tr/D%C3%BCnyas%C4%B1-Kar%C4%B1%C5%9F%C4%B1k-Dolgulu-%C3%87ikolata-Kutulu/dp/B0CN733719?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0CN733719&ref_=dossier_default_ref_B0CN733719": 90.0,
+        "https://www.amazon.com.tr/STANLEY-Transit-FlipTop-Termos-Litre/dp/B0FZVWJKWG?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0FZVWJKWG&ref_=dossier_default_ref_B0FZVWJKWG": 35.0,
+        "https://www.amazon.com.tr/Nas%C4%B1l-Y%C4%B1rtar%C4%B1z-Beh%C3%A7et-Yal%C4%B1n-%C3%96zkara/dp/625879937X?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=625879937X&ref_=dossier_default_ref_625879937X": 70.0,
+        "https://www.amazon.com.tr/Thermal-Grizzly-PhaseSheet-performansl%C4%B1-elektriksel/dp/B0DB84CQW6?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0DB84CQW6&ref_=dossier_default_ref_B0DB84CQW6": 40.0,
+        "https://www.amazon.com.tr/Funko-POP-Koleksiyonluk-Heykelcik-Koleksiyoncular/dp/B08HH791HT?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B08HH791HT&ref_=dossier_default_ref_B08HH791HT": 365.0,
+        "https://www.amazon.com.tr/Tropik-Meyve-So%C4%9Fuk-250ml-Adet/dp/B0HG1S517Y?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0HG1S517Y&ref_=dossier_default_ref_B0HG1S517Y": 29.0,
+        "https://www.amazon.com.tr/KAHVE-DUNYASI-Orijin-%C3%87ikolata-Venezuela/dp/B0D6BWY1V5?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0D6BWY1V5&ref_=dossier_default_ref_B0D6BWY1V5": 30.0,
+        "https://www.amazon.com.tr/TOMMYLIFE-Pamuklu-Yumu%C5%9Fak-Comfort-E%C5%9Fofman/dp/B0GBXP1335?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0GBXP1335&ref_=dossier_default_ref_B0GBXP1335": 27.0,
+        "https://www.amazon.com.tr/MagSafe-%C3%87izilmeyen-Tutmayan-G%C3%B6r%C3%BCn%C3%BCml%C3%BC-%C3%87er%C3%A7eveli/dp/B0DJGYQZB3?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0DJGYQZB3&ref_=dossier_default_ref_B0DJGYQZB3": 90.0,
+        "https://www.amazon.com.tr/Hizalama-Tak%C4%B1l%C4%B1rken-Kesinlikle-B%C4%B1rakmayan-Darbelere/dp/B0GPY1RHF4?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0GPY1RHF4&ref_=dossier_default_ref_B0GPY1RHF4": 90.0,
+        "https://www.amazon.com.tr/Viko-Korumal%C4%B1-Toprakl%C4%B1-alt%C4%B1l%C4%B1-Kablolu/dp/B07B4CLFXF?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B07B4CLFXF&ref_=dossier_default_ref_B07B4CLFXF": 771.0,
+        "https://www.amazon.com.tr/Tuvaleti-Torbas%C4%B1-X8623-X8624-Uygundur/dp/B0FQ5QFQKQ?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0FQ5QFQKQ&ref_=dossier_default_ref_B0FQ5QFQKQ": 75.0,
+        "https://www.amazon.com.tr/Androidler-Elektrikli-Koyun-D%C3%BC%C5%9Fler-Mi/dp/6052658134?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=6052658134&ref_=dossier_default_ref_6052658134": 28.0,
+        "https://www.amazon.com.tr/Purina-Cat-Chow-Kitten-Pouch/dp/B0H4SG1FDV?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0H4SG1FDV&ref_=dossier_default_ref_B0H4SG1FDV": 26.0,
+        "https://www.amazon.com.tr/DeFacto-Standart-Elastik-Ba%C4%9Fc%C4%B1kl%C4%B1-I4855AX26SM/dp/B0HK2YCVFX?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0HK2YCVFX&ref_=dossier_default_ref_B0HK2YCVFX": 26.0,
+        "https://www.amazon.com.tr/JACK-JONES-Erkek-%C5%9Fortu-paket/dp/B0CZ6YZNCJ?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0CZ6YZNCJ&ref_=dossier_default_ref_B0CZ6YZNCJ": 34.0,
+        "https://www.amazon.com.tr/DeFacto-100-Minecraft-Lisansl%C4%B1-Overs%C4%B1ze-I2014A826AU/dp/B0HCF7Y7LT?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0HCF7Y7LT&ref_=dossier_default_ref_B0HCF7Y7LT": 100.0,
+        "https://www.amazon.com.tr/CaseOnn-AirPods-GamePad-Tasar%C4%B1m%C4%B1-Kilitli/dp/B0HJP6FGKZ?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0HJP6FGKZ&ref_=dossier_default_ref_B0HJP6FGKZ": 91.0,
+        "https://www.amazon.com.tr/MCDODO-CA-6872-Type-c-H%C4%B1zl%C4%B1-%C5%9EarjE-Marker/dp/B0GXC265JR?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0GXC265JR&ref_=dossier_default_ref_B0GXC265JR": 60.0,
+        "https://www.amazon.com.tr/Bluey-Hastane-Bast%C4%B1r-%C3%87%C4%B1kar-Kitab%C4%B1/dp/6253843338?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=6253843338&ref_=dossier_default_ref_6253843338": 58.0,
+        "https://www.amazon.com.tr/Koruyucu-Kar%C5%9F%C4%B1t%C4%B1-Nemlendirici-Ayd%C4%B1nlat%C4%B1c%C4%B1-Serumu/dp/B0GRBX58FX?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0GRBX58FX&ref_=dossier_default_ref_B0GRBX58FX": 40.0,
+        "https://www.amazon.com.tr/Viko-Multi-Let-Priztoprakl%C4%B1-Kablolu-Priz/dp/B07DKHW4X3?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B07DKHW4X3&ref_=dossier_default_ref_B07DKHW4X3": 59.0
       }
     },
     {
@@ -1523,7 +1553,7 @@
       "url": "https://www.hepsiburada.com/dv/super-fiyat-super-teklif",
       "minDropPercent": 20,
       "scannedCount": 0,
-      "status": "Taranamadı (Erisilemedi / Bot korumasi)",
+      "status": "0 ürün tarandı (Chromium)",
       "knownPrices": {}
     },
     {
@@ -1594,19 +1624,9 @@
   ],
   "bigDeals": [
     {
-      "title": "Anthony Jackson 6 Çift Kutulu BAMBU Premium Klasik Erkek Çorap -% 18 60 günün en düşük fiyatı 491,92 TL 491 92 TL Önceki: 599,90 TL 599,90 T",
-      "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/Anthony-Jackson-Kutulu-Premium-Klasik/dp/B0F4NBYSG7?pd_rd_w=D6dPB&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=EFQSCX0H7DMR31A6935K&pd_rd_wg=PFOec&pd_rd_r=cc454c61-4353-4b2f-9b76-408bdc9457e3&pd_rd_i=B0F4NBYSG7&ref_=dossier_default_ref_B0F4NBYSG7",
-      "oldPrice": 599.9,
-      "newPrice": 60.0,
-      "dropPercent": 90.0,
-      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
-      "isFromCategory": true
-    },
-    {
       "title": "Funko POP! TV: Breaking Bad - Jesse Pinkman | Resmi Ürün - Raf Teşhir için Koleksiyonluk Vinil Heykelcik - Hayranlar ve Koleksiyoncular için",
       "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/Funko-POP-Koleksiyonluk-Heykelcik-Koleksiyoncular/dp/B08HH791HT?pd_rd_w=D6dPB&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=EFQSCX0H7DMR31A6935K&pd_rd_wg=PFOec&pd_rd_r=cc454c61-4353-4b2f-9b76-408bdc9457e3&pd_rd_i=B08HH791HT&ref_=dossier_default_ref_B08HH791HT",
+      "url": "https://www.amazon.com.tr/Funko-POP-Koleksiyonluk-Heykelcik-Koleksiyoncular/dp/B08HH791HT?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B08HH791HT&ref_=dossier_default_ref_B08HH791HT",
       "oldPrice": 3299.0,
       "newPrice": 365.0,
       "dropPercent": 88.9,
@@ -1614,9 +1634,19 @@
       "isFromCategory": true
     },
     {
+      "title": "Minesk iPhone 16 Pro için MagSafe ile Uyumlu Çizilmeyen ve Parmak İzi Tutmayan Deri Görünümlü Metal Tuşlu ve Metal Lens Çerçeveli Hybrid Sil",
+      "site": "AMAZON",
+      "url": "https://www.amazon.com.tr/MagSafe-%C3%87izilmeyen-Tutmayan-G%C3%B6r%C3%BCn%C3%BCml%C3%BC-%C3%87er%C3%A7eveli/dp/B0DJGYQZB3?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0DJGYQZB3&ref_=dossier_default_ref_B0DJGYQZB3",
+      "oldPrice": 699.9,
+      "newPrice": 90.0,
+      "dropPercent": 87.1,
+      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
+      "isFromCategory": true
+    },
+    {
       "title": "Kahve Dünyası Lavi Sütlü ve Bitter Dolgulu Çikolata, 1kg Fırsat 651,90 TL 651 90 TL Önceki: 665,90 TL 665,90 TL",
       "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/D%C3%BCnyas%C4%B1-Kar%C4%B1%C5%9F%C4%B1k-Dolgulu-%C3%87ikolata-Kutulu/dp/B0CN733719?pd_rd_w=D6dPB&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=EFQSCX0H7DMR31A6935K&pd_rd_wg=PFOec&pd_rd_r=cc454c61-4353-4b2f-9b76-408bdc9457e3&pd_rd_i=B0CN733719&ref_=dossier_default_ref_B0CN733719",
+      "url": "https://www.amazon.com.tr/D%C3%BCnyas%C4%B1-Kar%C4%B1%C5%9F%C4%B1k-Dolgulu-%C3%87ikolata-Kutulu/dp/B0CN733719?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0CN733719&ref_=dossier_default_ref_B0CN733719",
       "oldPrice": 665.9,
       "newPrice": 90.0,
       "dropPercent": 86.5,
@@ -1624,22 +1654,72 @@
       "isFromCategory": true
     },
     {
-      "title": "GoWith 3'lü Pamuklu Havlulu Termal Outdoor Trekking İş Çorabı 6016 | Topuk Burun Destekli, Dayanıklı, Nem Kontrollü Performans Çorabı -% 11 ",
+      "title": "Kahve Dünyası Orijin Çikolata Venezuela -% 30 365 günün en düşük fiyatı 149,90 TL 149 90 TL Önceki: 213,13 TL 213,13 TL",
       "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/GoWith-Dayan%C4%B1kl%C4%B1-Kontroll%C3%BC-Performans-6016/dp/B0CM6VFCHY?pd_rd_w=D6dPB&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=EFQSCX0H7DMR31A6935K&pd_rd_wg=PFOec&pd_rd_r=cc454c61-4353-4b2f-9b76-408bdc9457e3&pd_rd_i=B0CM6VFCHY&ref_=dossier_default_ref_B0CM6VFCHY",
-      "oldPrice": 419.9,
-      "newPrice": 60.0,
-      "dropPercent": 85.7,
+      "url": "https://www.amazon.com.tr/KAHVE-DUNYASI-Orijin-%C3%87ikolata-Venezuela/dp/B0D6BWY1V5?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0D6BWY1V5&ref_=dossier_default_ref_B0D6BWY1V5",
+      "oldPrice": 213.13,
+      "newPrice": 30.0,
+      "dropPercent": 85.9,
+      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
+      "isFromCategory": true
+    },
+    {
+      "title": "Cream Co. SPF50 Güneş Koruyucu Krem, Leke Karşıtı Nemlendirici Aydınlatıcı, 40 ML, Güneş Serumu -% 13 365 günün en düşük fiyatı 243,43 TL 24",
+      "site": "AMAZON",
+      "url": "https://www.amazon.com.tr/Koruyucu-Kar%C5%9F%C4%B1t%C4%B1-Nemlendirici-Ayd%C4%B1nlat%C4%B1c%C4%B1-Serumu/dp/B0GRBX58FX?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0GRBX58FX&ref_=dossier_default_ref_B0GRBX58FX",
+      "oldPrice": 278.73,
+      "newPrice": 40.0,
+      "dropPercent": 85.6,
+      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
+      "isFromCategory": true
+    },
+    {
+      "title": "Anthony Jackson 6 Çift Kutulu BAMBU Premium Klasik Erkek Çorap -% 18 Fırsat 491,92 TL 491 92 TL Önceki: 599,90 TL 599,90 TL",
+      "site": "AMAZON",
+      "url": "https://www.amazon.com.tr/Anthony-Jackson-Kutulu-Premium-Bay-Bayan/dp/B0CLDSS2NM?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0CLDSS2NM&ref_=dossier_default_ref_B0CLDSS2NM",
+      "oldPrice": 599.9,
+      "newPrice": 92.0,
+      "dropPercent": 84.7,
+      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
+      "isFromCategory": true
+    },
+    {
+      "title": "Bluey – Hastane – Bastır – Çıkar – Oyna Kitabı – Sert Kapak -% 14 Fırsat 251,58 TL 251 58 TL Önceki: 294,00 TL 294,00 TL",
+      "site": "AMAZON",
+      "url": "https://www.amazon.com.tr/Bluey-Hastane-Bast%C4%B1r-%C3%87%C4%B1kar-Kitab%C4%B1/dp/6253843338?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=6253843338&ref_=dossier_default_ref_6253843338",
+      "oldPrice": 294.0,
+      "newPrice": 58.0,
+      "dropPercent": 80.3,
+      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
+      "isFromCategory": true
+    },
+    {
+      "title": "CaseOnn Apple AirPods 5 Kılıf GamePad Tasarımı Kilitli Kapak Beyaz [AirPods 5 ile Uyumlu] -% 11 365 günün en düşük fiyatı 355,91 TL 355 91 T",
+      "site": "AMAZON",
+      "url": "https://www.amazon.com.tr/CaseOnn-AirPods-GamePad-Tasar%C4%B1m%C4%B1-Kilitli/dp/B0HJP6FGKZ?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0HJP6FGKZ&ref_=dossier_default_ref_B0HJP6FGKZ",
+      "oldPrice": 399.9,
+      "newPrice": 91.0,
+      "dropPercent": 77.2,
       "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
       "isFromCategory": true
     },
     {
       "title": "Nasıl Yırtarız? -% 14 Fırsat 176,70 TL 176 70 TL Önceki: 206,21 TL 206,21 TL",
       "site": "AMAZON",
-      "url": "https://www.amazon.com.tr/Nas%C4%B1l-Y%C4%B1rtar%C4%B1z-Beh%C3%A7et-Yal%C4%B1n-%C3%96zkara/dp/625879937X?pd_rd_w=D6dPB&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=EFQSCX0H7DMR31A6935K&pd_rd_wg=PFOec&pd_rd_r=cc454c61-4353-4b2f-9b76-408bdc9457e3&pd_rd_i=625879937X&ref_=dossier_default_ref_625879937X",
+      "url": "https://www.amazon.com.tr/Nas%C4%B1l-Y%C4%B1rtar%C4%B1z-Beh%C3%A7et-Yal%C4%B1n-%C3%96zkara/dp/625879937X?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=625879937X&ref_=dossier_default_ref_625879937X",
       "oldPrice": 206.21,
       "newPrice": 70.0,
       "dropPercent": 66.1,
+      "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
+      "isFromCategory": true
+    },
+    {
+      "title": "Minesk iPhone 17 Pro Max/18 Pro Max ile Uyumlu Hizalama Aparatlı Takılırken Camın Altında Kesinlikle Toz Bırakmayan Darbelere Karşı Ekstra G",
+      "site": "AMAZON",
+      "url": "https://www.amazon.com.tr/Hizalama-Tak%C4%B1l%C4%B1rken-Kesinlikle-B%C4%B1rakmayan-Darbelere/dp/B0GPY1RHF4?pd_rd_w=nVya7&content-id=amzn1.sym.5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_p=5848046d-0c5d-47e7-a878-2f871db37264&pf_rd_r=KR1DHVNCVF4XHNX4SNS7&pd_rd_wg=zEF0q&pd_rd_r=04c89755-07ca-4efa-b383-f834fe6a0cc1&pd_rd_i=B0GPY1RHF4&ref_=dossier_default_ref_B0GPY1RHF4",
+      "oldPrice": 249.9,
+      "newPrice": 90.0,
+      "dropPercent": 64.0,
       "comparisonSummary": "Kaynak: Amazon TR Günün Fırsatları (AMAZON)",
       "isFromCategory": true
     }
