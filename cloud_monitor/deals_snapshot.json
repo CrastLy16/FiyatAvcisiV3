@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797603120448,
+  "updatedAt": 1797606293807,
   "products": [
     {
       "id": "p_5b262716",
@@ -1637,8 +1637,8 @@
       "site": "MEDIAMARKT",
       "url": "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar",
       "minDropPercent": 20,
-      "scannedCount": 7,
-      "status": "7 ürün tarandı (HTTP)",
+      "scannedCount": 12,
+      "status": "12 ürün tarandı (HTTP)",
       "knownPrices": {
         "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar": 40.0,
         "https://www.mediamarkt.com.tr/tr/campaign/avantajli-urunler": 2000.0,
@@ -1649,7 +1649,12 @@
         "https://www.mediamarkt.com.tr/tr/category/12000-btu-klima-873049.html": 120.0,
         "https://www.mediamarkt.com.tr/tr/category/18000-btu-klima-898013.html": 180.0,
         "https://www.mediamarkt.com.tr/tr/category/24000-btu-klima-898015.html": 240.0,
-        "https://www.mediamarkt.com.tr/tr/promo-list/PFF_01A_NB_M365_011226": 40.0
+        "https://www.mediamarkt.com.tr/tr/promo-list/PFF_01A_NB_M365_011226": 40.0,
+        "https://www.mediamarkt.com.tr/tr/promo-list/PFF_16A_KMPNY_FF_161226?query=PFF_16A_KMPNY_FF_161226&currentprice=30000.0-150999.0": 30000.0,
+        "https://www.mediamarkt.com.tr/tr/promo-list/PFF_16A_KMPNY_FF_161226?query=PFF_16A_KMPNY_FF_161226&currentprice=15000.0-30000.0": 30000.0,
+        "https://www.mediamarkt.com.tr/tr/promo-list/PFF_16A_KMPNY_FF_161226?query=PFF_16A_KMPNY_FF_161226&currentprice=5000.0-15000.0": 15000.0,
+        "https://www.mediamarkt.com.tr/tr/promo-list/PFF_16A_KMPNY_FF_161226?query=PFF_16A_KMPNY_FF_161226&currentprice=2500.0-5000.0": 5000.0,
+        "https://www.mediamarkt.com.tr/tr/promo-list/PFF_16A_KMPNY_FF_161226?query=PFF_16A_KMPNY_FF_161226&currentprice=0.0-2500.0": 2500.0
       }
     }
   ],
