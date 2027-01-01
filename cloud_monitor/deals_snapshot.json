@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798766957575,
+  "updatedAt": 1798793108732,
   "products": [
     {
       "id": "p_5b262716",
@@ -1637,8 +1637,8 @@
       "site": "MEDIAMARKT",
       "url": "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar",
       "minDropPercent": 20,
-      "scannedCount": 14,
-      "status": "14 ürün tarandı (HTTP)",
+      "scannedCount": 8,
+      "status": "8 ürün tarandı (HTTP)",
       "knownPrices": {
         "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar": 40.0,
         "https://www.mediamarkt.com.tr/tr/campaign/avantajli-urunler": 2000.0,
